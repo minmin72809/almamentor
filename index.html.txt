@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlmaMentor</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff8fb;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #ffd9ec;
+      padding: 30px 20px;
+      text-align: center;
+      border-bottom: 2px solid #ffcce0;
+    }
+    h1 {
+      color: #b94f7a;
+      margin-bottom: 10px;
+    }
+    main {
+      max-width: 750px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    section {
+      margin-bottom: 50px;
+    }
+    h2 {
+      color: #b94f7a;
+      border-left: 5px solid #ffbcd1;
+      padding-left: 10px;
+    }
+    p, li {
+      font-size: 16px;
+    }
+    hr {
+      border: none;
+      border-top: 2px solid #ffe3ee;
+      margin: 40px 0;
+    }
+    footer {
+      background-color: #ffd9ec;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #555;
+    }
+    .question {
+      margin-top: 10px;
+      font-weight: 600;
+    }
+    .answer {
+      margin-bottom: 15px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    textarea {
+      width: 100%;
+      height: 100px;
+      border: 2px solid #ffbcd1;
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 14px;
+    }
+    button {
+      background-color: #ffbcd1;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      color: #333;
+      transition: background-color 0.3s;
+    }
+    button:hover {
+      background-color: #ffaec3;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AlmaMentor</h1>
+    <p>Твой помощник в адаптации к университетской жизни</p>
+  </header>
+
+  <main>
+    <section id="about">
+      <p>Мы помогаем студентам чувствовать себя увереннее, сохранять баланс и не теряться в потоке дел.</p>
+      <ul>
+        <li>🔹 Найди ответы на частые вопросы</li>
+        <li>🔹 Получай советы и поддержку</li>
+        <li>🔹 Будь частью студенческого комьюнити</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <section id="faq">
+      <h2>💬 FAQ и советы</h2>
+      <p class="question">Как организовать учёбу и не выгореть</p>
+      <p class="answer">→ Делай небольшие перерывы, используй правило 25/5 (25 минут учёбы — 5 минут отдыха). Не пытайся сделать всё за один день.</p>
+
+      <p class="question">Что делать, если не хватает мотивации</p>
+      <p class="answer">→ Разбей цели на мелкие шаги и награждай себя за выполнение. Напомни себе, зачем ты выбрал эту специальность.</p>
+
+      <p class="question">Как наладить отношения с преподавателями</p>
+      <p class="answer">→ Будь вежлив, приходи на пары вовремя, не бойся задавать вопросы — преподаватели ценят инициативу.</p>
+
+      <p class="question">Где искать помощь в университете</p>
+      <p class="answer">→ Обратись к кураторам, в центр поддержки студентов или напиши нам — подскажем, к кому лучше обратиться.</p>
+    </section>
+
+    <hr>
+
+    <section id="balance">
+      <h2>🧘 Баланс</h2>
+      <p class="question">Советы по тайм-менеджменту</p>
+      <p class="answer">→ Планируй день с вечера. Определи 3 приоритета — остальное второстепенно.</p>
+
+      <p class="question">Как отдыхать без чувства вины</p>
+      <p class="answer">→ Отдых — часть продуктивности. Без перерыва падает концентрация, поэтому отдыхай осознанно: прогуляйся, выпей чай, отключись от телефона.</p>
+
+      <p class="question">Упражнения для снижения стресса</p>
+      <p class="answer">→ Сделай дыхательную паузу: вдохни на 4 счёта, задержи дыхание на 4, выдохни на 4. Повтори 3 раза.</p>
+
+      <p class="question">Полезные привычки для стабильности</p>
+      <p class="answer">→ Пей воду, высыпайся, старайся есть вовремя и уделяй время хобби — это помогает держать баланс.</p>
+    </section>
+
+    <hr>
+
+    <section id="life">
+      <h2>🎓 Студенческая жизнь</h2>
+      <p class="question">Анонсы событий и встреч</p>
+      <p class="answer">→ Следи за календарём — мы публикуем актуальные ивенты AlmaU, лекции и встречи по интересам.</p>
+
+      <p class="question">Волонтёрские и карьерные возможности</p>
+      <p class="answer">→ Присоединяйся к проектам Лиги волонтёров, участвуй в университетских инициативах — это опыт и новые друзья.</p>
+
+      <p class="question">Интересные места в Алматы</p>
+      <p class="answer">→ Парк Первого Президента, Кок-Тобе, кофейни рядом с AlmaU — отличные места для отдыха и общения.</p>
+
+      <p class="question">Лайфхаки от старшекурсников</p>
+      <p class="answer">→ Не бойся пробовать новое и спрашивать совета — каждый первокурсник через это проходил.</p>
+    </section>
+
+    <hr>
+
+    <section id="contact">
+      <h2>🗣️ Задай вопрос</h2>
+      <p>Хочешь спросить — но не знаешь у кого?</p>
+      <ul>
+        <li>• Задай вопрос анонимно в форме ниже</li>
+        <li>• Получи ответ от студентов старших курсов или выпускников</li>
+        <li>• Найди совет, поддержку и понимание</li>
+      </ul>
+      <p><em>💬 Ты не один — каждый студент сталкивался с трудностями. Просто спроси.</em></p>
+
+      <form>
+        <textarea placeholder="Напиши свой вопрос..."></textarea>
+        <button>Отправить</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 AlmaMentor — поддержка студентов AlmaU
+  </footer>
+
+</body>
+</html>
